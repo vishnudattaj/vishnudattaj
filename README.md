@@ -6,7 +6,7 @@ ML Research, applied ML, and quant backtesting.
 
 ## Featured Work
 
-- 📄 [**Beyond the Expert: An Algorithmic Approach to Correcting Expert Bias in Fantasy Football Projections**](https://wsb.wharton.upenn.edu/wharton-sports-analytics-journal/2026-spring-edition/#Jayanti)
+- 📄 [**Beyond the Expert: An Algorithmic Approach to Correcting Expert Bias in Fantasy Football Projections**](https://wsb.wharton.upenn.edu/beyond-the-expert-an-algorithmic-approach-to-correcting-expert-bias-in-fantasy-football-projections/)
 - 🏀 **The Basketball Oracle** — NBA forecasting and analytics platform
 - 📈 **Volatility-Adjusted Momentum Engine** — Quantitative equities backtesting framework
 
